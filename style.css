@@ -1,0 +1,47 @@
+main{
+    background-color: hsl(64, 43%, 78%);
+}
+body{
+    font-size: 16px;
+    margin: 20px;
+    align-content: center;
+    
+}
+/* mobile styles (default) */
+
+/* media query for tablets and larger screens */
+
+h2{
+    color: brown;
+}
+h3{
+    color: rgb(142, 29, 104);
+}
+#mym{
+    align-self: auto;
+    height: 200px;
+    width: 100%;
+}
+.myid{
+    background-color: rgb(245, 235, 241);
+}
+.attribution {
+    font-size: 11px; text-align: center; 
+}
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
+.trh{
+    color: brown;
+    font-size: medium;
+}
+@media screen and (min-width: 768px) {
+    body {
+        font-size: 18px; /* Increase font size for larger screens */
+        padding: 20px;
+        align-content: center;
+        justify-content: center;
+        width: 50%;
+        margin-left: 25%;
+    }
+}
